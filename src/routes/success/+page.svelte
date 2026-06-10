@@ -1,0 +1,1 @@
+<div class="container"><div class="card"><h1>Payment successful</h1><p class="muted">Your subscription is being activated. Go back to your dashboard.</p><a class="btn" href="/dashboard">Dashboard</a></div></div>

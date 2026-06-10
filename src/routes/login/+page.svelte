@@ -1,0 +1,2 @@
+<script lang="ts">let { form } = $props();</script>
+<div class="container"><div class="card" style="max-width:480px;margin:auto"><h1>Login</h1><p class="muted">Enter your email to receive a Supabase magic link.</p><form method="POST" action="?/signIn" class="grid"><label>Email<input name="email" type="email" required /></label><button>Send magic link</button></form>{#if form?.message}<p class="success">{form.message}</p>{/if}</div></div>

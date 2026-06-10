@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# SvelteKit
+.svelte-kit/
+build/
+
+# Vercel
+.vercel/
+
+# Environment variables
+.env
+.env.local
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/settings.json
